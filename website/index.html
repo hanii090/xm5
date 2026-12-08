@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#101611">
+  <meta name="description" content="Control your Sony WH-1000XM5 from the Mac menu bar. Switch noise modes, tune EQ and recall listening scenes with a shortcut.">
+  <meta property="og:title" content="XM5 · Headphone controls for Mac">
+  <meta property="og:description" content="Noise control, EQ and listening scenes for your WH-1000XM5. One click from the Mac menu bar.">
+  <title>XM5 · Headphone controls for Mac</title>
+  <link rel="icon" href="media/xm5.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav-shell">
+    <div class="container nav">
+      <a class="brand" href="./" aria-label="XM5 home"><img src="media/xm5.png" width="34" height="34" alt=""><span>XM5</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#scenes">Scenes</a>
+        <a href="#features">Features</a>
+        <a href="#setup">Setup</a>
+      </nav>
+      <a class="button button-small" href="#download">Get XM5 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="product-line"><span></span> WH-1000XM5 on macOS</p>
+        <h1 id="hero-title">Headphones,<br><em>within reach.</em></h1>
+        <p class="hero-description">Change noise control, tune your EQ, and switch listening scenes from the Mac menu bar.</p>
+        <div class="hero-actions">
+          <a class="button" href="#download">Get XM5 for Mac <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#scenes">Explore scenes <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="hero-interface">
+        <img src="media/overview-dark.webp" width="1408" height="1048" alt="XM5 Overview with 80% headset battery, listening mode controls and shortcuts for Focus, Commute and Calls.">
+      </figure>
+    </section>
+
+    <section id="scenes" class="section container" aria-labelledby="scenes-title">
+      <div class="section-heading">
+        <h2 id="scenes-title">Three ways to listen.</h2>
+        <p>Start with these scenes or save your own EQ, noise mode, and sound settings for later.</p>
+      </div>
+      <div class="scenes">
+        <article class="scene-card">
+          <span class="scene-symbol" aria-hidden="true">☾</span>
+          <h3>Focus</h3>
+          <p>Turn on noise cancelling and turn off Speak-to-Chat for uninterrupted work.</p>
+          <kbd>⌃⌘1</kbd>
+        </article>
+        <article class="scene-card">
+          <span class="scene-symbol" aria-hidden="true">≋</span>
+          <h3>Commute</h3>
+          <p>Let station announcements and the sound of the street through.</p>
+          <kbd>⌃⌘2</kbd>
+        </article>
+        <article class="scene-card">
+          <span class="scene-symbol" aria-hidden="true">◍</span>
+          <h3>Calls</h3>
+          <p>Bring in room sound and put more emphasis on voices.</p>
+          <kbd>⌃⌘3</kbd>
+        </article>
+      </div>
+    </section>
+
+    <section id="features" class="section container features" aria-labelledby="features-title">
+      <div class="section-heading">
+        <h2 id="features-title">Control it from your Mac.</h2>
+      </div>
+      <div class="feature-detail">
+        <div>
+          <h3>See what went through.</h3>
+          <p>Activity shows the changes you made in XM5, changes reported by the headphones, and which requests the headphones confirmed.</p>
+        </div>
+        <img src="media/activity-dark.webp" alt="The XM5 Activity page showing confirmed changes and a change reported by the headphones." width="1408" height="1048" loading="lazy">
+      </div>
+      <dl class="feature-list">
+        <div><dt>Keyboard shortcuts</dt><dd><kbd>⌘1</kbd>–<kbd>⌘8</kbd> for pages, <kbd>⌃⌘1</kbd>–<kbd>⌃⌘9</kbd> for scenes, <kbd>⌘K</kbd> to connect, and <kbd>⌘R</kbd> to refresh.</dd></div>
+        <div><dt>Automatic reconnect</dt><dd>XM5 remembers your last headset and reconnects when it is available again.</dd></div>
+        <div><dt>18 languages</dt><dd>Follow your Mac’s language or choose one in XM5 Settings.</dd></div>
+        <div><dt>Open at login</dt><dd>Enable it in Settings to have XM5 start quietly in the menu bar.</dd></div>
+      </dl>
+    </section>
+
+    <section id="setup" class="section container setup" aria-labelledby="setup-title">
+      <h2 id="setup-title">Pair once. Open from the menu bar.</h2>
+      <ol>
+        <li>Pair your WH-1000XM5 in macOS Bluetooth Settings.</li>
+        <li>Open the XM5 disk image, drag XM5 into Applications, then open it.</li>
+        <li>Allow Bluetooth access and click the XM5 icon in the menu bar.</li>
+      </ol>
+      <details>
+        <summary>Which Macs and headphones does it support?</summary>
+        <p>This download is for Apple silicon Macs on macOS 14 or later. Liquid Glass is available on macOS 26 or later. XM5 is built around the Sony WH-1000XM5. Other compatible models can expose different controls.</p>
+      </details>
+      <details>
+        <summary>Where are scenes and Activity stored?</summary>
+        <p>On your Mac. XM5 communicates directly with the headphones over Bluetooth, and the app has no account requirement.</p>
+      </details>
+    </section>
+
+    <section id="download" class="container download" aria-labelledby="download-title">
+      <div>
+        <h2 id="download-title">XM5 for macOS</h2>
+        <p>Apple silicon · macOS 14 or later · Preview build</p>
+      </div>
+      <a class="button" href="https://github.com/hanii090/xm5/releases">Download XM5 (.dmg) <span aria-hidden="true">↓</span></a>
+    </section>
+  </main>
+  <footer class="container footer">
+    <a class="brand" href="./"><img src="media/xm5.png" width="28" height="28" alt=""><span>XM5</span></a>
+    <p>Independent software for compatible headphones. Sony and WH-1000XM5 are trademarks of their owners.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+[workspace]
+resolver = "3"
+members = ["crates/core", "crates/bluetooth", "crates/app", "crates/ffi"]
+
+[workspace.package]
+version = "0.5.1"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+sc-core = { path = "crates/core" }
+sc-bluetooth = { path = "crates/bluetooth" }
+async-channel = "2"
