@@ -3,7 +3,7 @@
   <h1>XM5</h1>
   <p><strong>Your WH-1000XM5 controls in the Mac menu bar.</strong></p>
   <p>Switch noise modes, tune the equalizer, and recall your favourite listening settings with a shortcut.</p>
-  <p><a href="https://github.com/hanii090/xm5/releases"><strong>Download for Mac (.dmg)</strong></a> · <a href="#build-from-source">Build from source</a> · <a href="https://github.com/hanii090/xm5/issues">Report an issue</a></p>
+  <p><a href="https://github.com/hanii090/xm5/raw/f9b829549392e1aead66b66132b1bc9eabf97275/XM5-macos-arm64.dmg"><strong>Download for Mac (.dmg)</strong></a> · <a href="#build-from-source">Build from source</a> · <a href="https://github.com/hanii090/xm5/issues">Report an issue</a></p>
   <p>Apple silicon preview · macOS 14+ · MIT</p>
 </div>
 
@@ -16,11 +16,22 @@
 
 ## Install
 
-1. Download the **XM5 macOS DMG** from [Releases](https://github.com/hanii090/xm5/releases), open it, and drag **XM5** into **Applications**.
+1. Download [**XM5 for Mac (.dmg)**](https://github.com/hanii090/xm5/raw/f9b829549392e1aead66b66132b1bc9eabf97275/XM5-macos-arm64.dmg), open it, and drag **XM5** into **Applications**.
 2. Pair your headset in **System Settings → Bluetooth**.
 3. Open XM5 from **Applications**, allow Bluetooth access, then click the headphones icon in the menu bar.
 
 The downloadable preview is for **Apple silicon** Macs running **macOS 14 or later**. Liquid Glass appears on macOS 26 and later. The preview is ad-hoc signed, so macOS may ask for first-launch approval. [Apple’s guide to opening an app safely](https://support.apple.com/en-gb/102445)
+
+<details>
+<summary>Verify the installer checksum</summary>
+
+```sh
+shasum -a 256 XM5-macos-arm64.dmg
+```
+
+The SHA-256 should be `2d7a4e7f61ceb1412509a8431705042f6b079aa6039f0bf11ed0a16376250ecb`.
+
+</details>
 
 ## What you can do
 

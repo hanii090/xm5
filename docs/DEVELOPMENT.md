@@ -42,4 +42,4 @@ cargo clippy --workspace --all-targets -- -D warnings
 
 The included GitHub workflow packages releases in the repository that owns the workflow. Set `XM5_RELEASE_REPO=owner/repo` when manually building a distribution that should check for updates. Local builds with no repository configured use Bluetooth without a release check. Use `XM5_ARTIFACTS` to install an archive from a local folder.
 
-Open `website/index.html` or run `python3 -m http.server 8000 --directory website` from the repository root. The download link opens [GitHub Releases](https://github.com/hanii090/xm5/releases). The current preview DMG is for Apple silicon Macs.
+Open `website/index.html` or run `python3 -m http.server 8000 --directory website` from the repository root. The download link points to a versioned DMG in the GitHub repository. The current preview DMG is for Apple silicon Macs.
